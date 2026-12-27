@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.3",
-  "apkUrl": "https://raw.githubusercontent.com/mohammedabdo-dev/amr-updates/main/amr-1.3b.apk",
-  "notes": "بقى يفهم «عايزك تدخل على الواتساب بتاعي تبعث رساله» كرسالة مش كاسم تطبيق، وبيسأل «هبعت لمين؟» و«هبعت إيه؟»، وكل الردود بالمصري، والتطبيق بيجيب التحديث بنفسه."
+ "versionCode": 4,
+ "versionName": "1.4",
+ "apkUrl": "https://raw.githubusercontent.com/mohammedabdo-dev/amr-updates/main/AMR-1.4.apk",
+ "notes": "بقى فيه زرار عايم فوق أي تطبيق: تدوس عليه وتتكلم من غير ما تفتح التطبيق، ومايك شغال في الخلفية بإشعار فيه زر وقف. وفيه مفتاح «التحكم في كل التطبيقات» (مقفول افتراضيًا وواتساب بس). وبقى يفهم أوامر بخطوتين زي «افتح يوتيوب وبعدين ابحث عن قطر»."
 }

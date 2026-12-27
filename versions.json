@@ -1,6 +1,6 @@
 {
- "versionCode": 5,
- "versionName": "1.5",
- "apkUrl": "https://raw.githubusercontent.com/mohammedabdo-dev/amr-updates/main/AMR-1.5.apk",
- "notes": "التشخيص بقى ظاهر: تحت كل رد سطر «فهمت: … · نسخة» بيوريك التطبيق فهم إيه. وفي الإعدادات كارت «فحص الفهم» بيجرّب 7 جمل جوه الموبايل وبيوريك نتيجة كل واحدة."
+ "versionCode": 6,
+ "versionName": "1.6",
+ "apkUrl": "https://raw.githubusercontent.com/mohammedabdo-dev/amr-updates/main/AMR-1.6.apk",
+ "notes": "فهم أسماء التطبيقات بقى صح: «شغل لي الواتس بتاعي» و«طب شغل تطبيق الماستجر» و«افتح الوتساب» كلها بتوصل للتطبيق الصح، ولو مش لاقي بيوريك 3 تطبيقات تدوس عليها. وفيه «اقفل/سكّر» بترجّعك للشاشة الرئيسية."
 }

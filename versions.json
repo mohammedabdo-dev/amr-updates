@@ -1,6 +1,6 @@
 {
- "versionCode": 4,
- "versionName": "1.4",
- "apkUrl": "https://raw.githubusercontent.com/mohammedabdo-dev/amr-updates/main/AMR-1.4.apk",
- "notes": "بقى فيه زرار عايم فوق أي تطبيق: تدوس عليه وتتكلم من غير ما تفتح التطبيق، ومايك شغال في الخلفية بإشعار فيه زر وقف. وفيه مفتاح «التحكم في كل التطبيقات» (مقفول افتراضيًا وواتساب بس). وبقى يفهم أوامر بخطوتين زي «افتح يوتيوب وبعدين ابحث عن قطر»."
+ "versionCode": 5,
+ "versionName": "1.5",
+ "apkUrl": "https://raw.githubusercontent.com/mohammedabdo-dev/amr-updates/main/AMR-1.5.apk",
+ "notes": "التشخيص بقى ظاهر: تحت كل رد سطر «فهمت: … · نسخة» بيوريك التطبيق فهم إيه. وفي الإعدادات كارت «فحص الفهم» بيجرّب 7 جمل جوه الموبايل وبيوريك نتيجة كل واحدة."
 }
